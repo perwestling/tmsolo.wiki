@@ -7,5 +7,6 @@ it possible to have multiple plays using the same deck.
 My intention is also to use this project to learn more about app development, possibly using Kotlin as a language and Bazel as a build system. 
 
 The project is opensource, without any licenses. If you want to contribute you are welcome.
+And of course, if you find a troubles please make an Issue for it.
 
 -- Per Westling, October 2018
